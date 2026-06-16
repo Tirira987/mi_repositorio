@@ -3,8 +3,8 @@ Sistema de Gestión de Mascotas
 Este repositorio contiene la resolución de la tarea práctica que compara dos paradigmas de desarrollo de software en Python: Programación Tradicional (Estructurada) y Programación Orientada a Objetos (POO).
 
 Información del Estudiante
-Nombre Completo: Richard arturo Tirira
-Asignatura: Programacion Orientada a Objetos
+Nombre Completo: Richard Arturo Tirira Díaz.
+Asignatura: Programacion Orientada a Objetos.
 Fecha: 14 Junio 2026
 
 ---
